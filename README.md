@@ -1,5 +1,5 @@
 <p align="center">
-🌾 Pagination helper method for Sequelize models
+Pagination helper method for Sequelize models.
 </p>
 
 ## 🌐 Description
