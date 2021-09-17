@@ -13,6 +13,9 @@
       "dev": "yarn prebuild & tsc -w",
       "prebuild": "rimraf dist"
    },
+   "files": [
+      "dist"
+   ],
    "dependencies": {},
    "devDependencies": {
       "prettier": "^2.2.0",
@@ -31,7 +34,7 @@
       "pagination",
       "mysql"
    ],
-   "author": "Yony <.>",
+   "author": "Yony",
    "license": "MIT",
    "bugs": {
       "url": "https://github.com/yonycalsin/nestjs-sequelize-paginate/issues"
