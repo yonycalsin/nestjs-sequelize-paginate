@@ -1,7 +1,3 @@
-<p align="center">
-Pagination helper method for Sequelize models.
-</p>
-
 ## 🌐 Description
 
 Under the hood, nestjs-sequelize-paginate makes use of the [nest framework](https://nestjs.com/), and you also need to install [nestjs](https://nestjs.com/), and [sequelize](https://docs.nestjs.com/techniques/database#sequelize-integration) !
