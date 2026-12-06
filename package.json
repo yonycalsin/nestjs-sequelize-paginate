@@ -1,8 +1,7 @@
 {
   "name": "nestjs-sequelize-paginate",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Pagination helper method for Sequelize models.",
-
   "directories": {
     "lib": "lib"
   },
