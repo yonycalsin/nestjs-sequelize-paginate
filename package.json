@@ -14,7 +14,7 @@
     "check-format": "npm run prettier -- --list-different",
     "format": "npm run prettier -- --write",
     "typecheck": "tsc --noEmit"
-  }
+  },
   "files": [
     "dist"
   ],
